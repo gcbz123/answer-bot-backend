@@ -1,0 +1,113 @@
+# 忽略敏感文件
+.env
+.env.*
+*.log
+error.log
+server.log
+
+# 临时文件
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+
+# 构建产物
+*.exe
+answer-bot.exe
+
+# 开发工具
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 依赖
+node_modules/
+package-lock.json
+
+# 数据文件
+question_bank.json
+extracted_questions.json
+
+# 日志
+logs/
+*.log
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 依赖目录
+jspm_packages/
+
+# 可选的缓存目录
+.cache/
+.parcel-cache/
+
+# 可选的eslint缓存
+.eslintcache
+
+# Microbundle缓存
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# 可选的 REPL历史
+.node_repl_history
+
+# yarn错误日志
+yarn-error.log
+
+# yarn Integrity文件
+.yarn-integrity
+
+# dotenv环境变量文件
+.env.test
+.env.production
+
+# parcel-bundler缓存
+.cache
+.parcel-cache
+
+# next.js构建输出
+.next
+
+# nuxt.js构建输出
+.nuxt
+
+# vuepress构建输出
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox缓存
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS文件
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

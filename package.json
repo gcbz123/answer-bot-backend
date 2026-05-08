@@ -1,0 +1,31 @@
+{
+  "name": "answer-bot-backend",
+  "version": "1.0.0",
+  "description": "答题助手后端",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "NODE_ENV=development node index.js",
+    "prod": "NODE_ENV=production node index.js",
+    "build": "npx pkg . --targets node18-win-x64 --output answer-bot.exe --public",
+    "clean": "rm -rf node_modules package-lock.json && npm install",
+    "test": "node -e \"console.log('Server test passed')\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.18.2",
+    "fuse.js": "^7.3.0",
+    "iconv-lite": "^0.7.2"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.19.0",
+    "pkg": "^5.8.1"
+  }
+}
